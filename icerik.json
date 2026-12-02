@@ -1,0 +1,122 @@
+{
+ "bicim": 1,
+ "icerik_surumu": 1,
+ "min_uygulama_build": 0,
+ "oyunlarimiz": [
+  {
+   "kimlik": "purrfect_sort",
+   "ad": "Purrfect Sort: Luna's Shop",
+   "aciklama": {
+    "tr": "Luna'nın dükkânında rafları düzenle, aynı üç eşyayı eşleştir.",
+    "en": "Tidy the shelves in Luna's shop and match three of the same item."
+   },
+   "app_store_id": "6834770628",
+   "durum": "yayinda",
+   "sira": 1,
+   "ikon": {
+    "dosya": "oyunlarimiz/purrfect_sort.png",
+    "sha256": "7951a7954f851bd378cf0f145187d23a24c6e59d39584892fc78125ba9852fde",
+    "boyut": 114585
+   },
+   "gorsel": {
+    "tr": {
+     "dosya": "oyunlarimiz/purrfect_sort_tr.jpg",
+     "sha256": "ae9108524702dd32bc2a6bc442cd0fd87bfbe1e52b5f49e1831637e86db0b077",
+     "boyut": 123091
+    },
+    "en": {
+     "dosya": "oyunlarimiz/purrfect_sort_en.jpg",
+     "sha256": "0c3fca94f43d0e3c45685fa8703f3bd9ac55a4243750bdfe62316faa153b7d35",
+     "boyut": 119848
+    }
+   },
+   "video": {
+    "dosya": "oyunlarimiz/purrfect_sort.ogv",
+    "sha256": "98839052d426fd8f9e5264da893d330aac62a4059c35f70daf1af07f062d19f0",
+    "boyut": 976585
+   }
+  },
+  {
+   "kimlik": "purrfect_pour",
+   "ad": "Purrfect Pour: Cocktail Bar",
+   "aciklama": {
+    "tr": "Bardakları kaydır ve birleştir, Luna'nın sahil barında siparişleri hazırla.",
+    "en": "Slide and merge glasses to fill the orders at Luna's beach bar."
+   },
+   "app_store_id": "6835197478",
+   "durum": "yakinda",
+   "sira": 2,
+   "ikon": {
+    "dosya": "oyunlarimiz/purrfect_pour.png",
+    "sha256": "572a09562e34600ceeec363b186f7b97cd813c5abc732707a2c164f6066472cc",
+    "boyut": 128564
+   },
+   "gorsel": {
+    "dosya": "oyunlarimiz/purrfect_pour_oyun.jpg",
+    "sha256": "2ae5e7fb386670601fc4030cfdc8e634e0b640b6ffb3874d4a5d4a3398fb8e73",
+    "boyut": 130323
+   },
+   "video": {
+    "dosya": "oyunlarimiz/purrfect_pour.ogv",
+    "sha256": "77422a2dde212c42f37c56b233a6ccc7bcac490cb26c18847a2b157277355a73",
+    "boyut": 1346997
+   }
+  },
+  {
+   "kimlik": "kelime_bahcesi",
+   "ad": {
+    "tr": "Kelime Bahçesi - Luna",
+    "en": "Word Meadow - Luna"
+   },
+   "aciklama": {
+    "tr": "Harf çarkından kelimeler bul, Luna'nın bahçesinde bulmacaları çöz.",
+    "en": "Find words on the letter wheel and solve puzzles in Luna's garden."
+   },
+   "app_store_id": {
+    "tr": "6829068594",
+    "en": "6829181967"
+   },
+   "durum": "yakinda",
+   "sira": 3,
+   "ikon": {
+    "dosya": "oyunlarimiz/kelime_bahcesi.png",
+    "sha256": "57d321aa73a3476dedaf84c8dca2001fa9f7fc03240ce34c1b54c614c7259f1d",
+    "boyut": 134993
+   },
+   "gorsel": {
+    "tr": {
+     "dosya": "oyunlarimiz/kelime_bahcesi_tr.jpg",
+     "sha256": "95983a260b770476f499ef80e85e0e132144faada2a2baaf7c5a484750f57ade",
+     "boyut": 81138
+    },
+    "en": {
+     "dosya": "oyunlarimiz/word_meadow_en.jpg",
+     "sha256": "b5e4e16ef2240c0a927c3c744ee8223da93e57c2fedbcbf6b9bab5bd88ebb6be",
+     "boyut": 81266
+    }
+   }
+  },
+  {
+   "kimlik": "bagdas",
+   "ad": {
+    "tr": "Bağ-Daş"
+   },
+   "aciklama": {
+    "tr": "16 kelimeyi ortak bağlarına göre dörderli gruplara ayır."
+   },
+   "app_store_id": {
+    "tr": "6841696549"
+   },
+   "durum": {
+    "tr": "yakinda",
+    "en": "gizli"
+   },
+   "sira": 4,
+   "ikon": {
+    "dosya": "oyunlarimiz/bagdas.png",
+    "sha256": "254f9cc441d4faabaae83ca8f9724810fa6afeb2d81063f7b56c5d101e2c39b2",
+    "boyut": 228738
+   }
+  }
+ ]
+}
